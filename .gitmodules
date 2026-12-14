@@ -9,3 +9,6 @@
 	path = third_party/maeto-frr
 	url = https://github.com/saphalpdyl/maeto-frr.git
 	branch = feat/bfdd-yang-notifications
+[submodule "mOS"]
+	path = mOS
+	url = https://github.com/saphalpdyl/mOS.git
