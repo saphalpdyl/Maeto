@@ -22,6 +22,7 @@ See [FAQs](#faqs) for questions. If not covered, feel free to email me at [mail@
 
 ## Contents
 
+- [](#)
 - [Contents](#contents)
 - [Architecture](#architecture)
   - [Controller](#controller)
@@ -97,9 +98,9 @@ Provider Point of Presence (PoP) of choice. They are also responsible for out-of
 ## Upstreams
 Here are the collections of contributions/discussions upstream (planned, ongoing, and complete) that Maeto brought in for me:
 
-- [in-progress] SRv6 TI-LFA Rebase [FRRouting/frr #20348](https://github.com/FRRouting/frr/pull/20348)
+- [under-review] SRv6 TI-LFA Rebase [FRRouting/frr #20348](https://github.com/FRRouting/frr/pull/20348) Superseded by [FRRouting/frr #25121](https://github.com/FRRouting/frr/pull/25121)
 - [in-progress] support NFT_* shift and boolean operations in expr.Bitwise [google/nftables #375](https://github.com/google/nftables/pull/375)
-- [in-progress] adds NFT_BITWISE_* {OP,DATA,SREG2} attributes... to match the kernel's support for it [golang/sys #854465](https://go-review.googlesource.com/c/sys/+/854465)
+- [under-review] adds NFT_BITWISE_* {OP,DATA,SREG2} attributes... to match the kernel's support for it [golang/sys #854465](https://go-review.googlesource.com/c/sys/+/854465)
 - [not-yet-submitted] FRR bfdd YANG notifications  [saphalpdyl/maeto-frr](https://github.com/saphalpdyl/maeto-frr)
 - [not-yet-submitted] xdp-bfd patch for IPv6 link-local sessions [saphalpdyl/xdp-bfd](https://github.com/saphalpdyl/xdp-bfd/) | upstream: [w453y/xdp-bfd](https://github.com/w453y/xdp-bfd)
 - [not-yet-submitted] FRR redistributed ipv6 table [saphalpdyl/maeto-frr commit 47d57d1](https://github.com/saphalpdyl/maeto-frr/commit/47d57d18f3d765808e1400e79956664b9c0e03f6)
